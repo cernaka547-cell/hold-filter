@@ -1,0 +1,9 @@
+{
+  "geode": "5.11.2",
+  "gd": { "android": "2.2081" },
+  "version": "v1.0.0",
+  "id": "cernaka.hold-filter",
+  "name": "Hold Filter",
+  "developer": "cernaka547-cell",
+  "description": "Ignores short releases while holding jump"
+}
